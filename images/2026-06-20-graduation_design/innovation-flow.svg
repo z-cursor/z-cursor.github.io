@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" role="img" aria-labelledby="t d">
+  <title id="t">找创新点的五个步骤</title>
+  <desc id="d">复现开源论文、找痛点、带约束问 AI、自己筛选、消融实验验证</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#8a94a6"/>
+    </marker>
+  </defs>
+  <g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif">
+    <rect width="960" height="210" rx="14" fill="#ffffff" stroke="#e3e7ec"/>
+    <text x="30" y="40" font-size="18" font-weight="700" fill="#1f2937">找创新点的五个步骤</text>
+
+    <g font-size="15" font-weight="600" text-anchor="middle">
+      <rect x="30"  y="68" width="150" height="56" rx="10" fill="#e8f1ff" stroke="#3b82f6"/>
+      <rect x="210" y="68" width="150" height="56" rx="10" fill="#e8f1ff" stroke="#3b82f6"/>
+      <rect x="390" y="68" width="150" height="56" rx="10" fill="#e8f1ff" stroke="#3b82f6"/>
+      <rect x="570" y="68" width="150" height="56" rx="10" fill="#e8f1ff" stroke="#3b82f6"/>
+      <rect x="750" y="68" width="180" height="56" rx="10" fill="#1d4ed8" stroke="#1d4ed8"/>
+      <text x="105" y="102" fill="#1e3a8a">1 复现开源论文</text>
+      <text x="285" y="102" fill="#1e3a8a">2 找痛点</text>
+      <text x="465" y="102" fill="#1e3a8a">3 带约束问 AI</text>
+      <text x="645" y="102" fill="#1e3a8a">4 自己筛选</text>
+      <text x="840" y="102" fill="#ffffff">5 消融实验验证</text>
+    </g>
+
+    <g stroke="#8a94a6" stroke-width="2" marker-end="url(#a)">
+      <line x1="182" y1="96" x2="206" y2="96"/>
+      <line x1="362" y1="96" x2="386" y2="96"/>
+      <line x1="542" y1="96" x2="566" y2="96"/>
+      <line x1="722" y1="96" x2="746" y2="96"/>
+    </g>
+
+    <g font-size="13" fill="#4b5563" text-anchor="middle">
+      <text x="105" y="152">先跑出论文里的曲线</text>
+      <text x="105" y="172">再谈改进</text>
+      <text x="285" y="152">假设、算法里的</text>
+      <text x="285" y="172">可疑点</text>
+      <text x="465" y="152">保留假设 / 模块可插拔</text>
+      <text x="465" y="172">/ 渐进式实现</text>
+      <text x="645" y="152">改动小 / 能单独验证</text>
+      <text x="645" y="172">/ 有文献背书</text>
+      <text x="840" y="152">单个模块 vs 组合</text>
+      <text x="840" y="172">把贡献落到图表上</text>
+    </g>
+  </g>
+</svg>
